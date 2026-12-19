@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou Nilton Vicente 👋
 
-<!--
-**niltinhoapp/niltinhoapp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor e gestor de tráfego na **ConectWeb**, em Macatuba, SP. Ajudo empresas a vender e atender melhor com tecnologia, automação e marketing digital.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 **Automação com IA no WhatsApp** — atendimento inteligente com a **Lívia**, para responder, qualificar e organizar clientes automaticamente
+- 🌐 **Sites e sistemas** — sites institucionais, landing pages e sistemas sob medida para empresas
+- 📈 **Tráfego pago** — campanhas no Google Ads e no Meta Ads (Facebook e Instagram)
+- 📍 **Google Business** — criação e otimização do Perfil da Empresa no Google para aparecer nas buscas e no mapa
+
+## Tecnologias
+
+JavaScript · TypeScript · React · Next.js · Node.js · APIs · Inteligência Artificial
+
+## Links
+
+- 🌐 [conectweb.online](https://conectweb.online)
+- 🤖 [Lívia — livia.conectweb.online](https://livia.conectweb.online)
